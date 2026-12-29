@@ -19,7 +19,11 @@ Op dezelfde pagina kun je de sleutel later wissen of vervangen. Plak hem nooit i
 ## Goed om te weten
 
 - Alleen openbare video's. Privé, verborgen of met leeftijdscontrole gaat niet.
-- Google geeft per dag een gratis tegoed, met hooguit 8 uur YouTube-video. Is het op, dan begint het rond 9 uur 's ochtends opnieuw.
+- Een antwoord duurt meestal 10 tot 40 seconden. Verschillende modellen van Google kijken tegelijk: een paar goede en een vlug. Hebben
+  de goede het te druk, dan krijg je het verslag van het vlugge. Dat geeft iets minder details.
+- Google geeft per dag een gratis tegoed: 20 beurten per goed model, en samen hooguit 8 uur YouTube-video. Een korte video kost er
+  meestal 2 tot 5. Zijn de goede modellen op, dan doet het vlugge verder. Rond 9 uur 's ochtends begint alles opnieuw.
+- Namen die alleen uitgesproken worden, kan Google verkeerd spellen. Er staat dan "spelling onzeker" bij.
 - In de [voorwaarden](https://ai.google.dev/gemini-api/terms) vraagt Google dat je minstens 18 jaar bent en dat je er zelf iets mee
   bouwt. Voor een app met andere gebruikers in Europa eist Google de betaalde versie. Gebruik de sleutel dus alleen voor jezelf.
 - Google krijgt de link van de video en de vraag, verder niets. De sleutel staat versleuteld in je eigen Cloudflare-account.
@@ -36,5 +40,14 @@ Op dezelfde pagina kun je de sleutel later wissen of vervangen. Plak hem nooit i
 
 ## Wat getest is
 
-Op 29 december 2026: de koppeling met een nagebootste Google, met elke foutmelding die Google beschrijft, en de vorm van elke vraag
-bij de echte Google. Nog niet getest: een echt verslag, want daarvoor is eerst een sleutel nodig.
+Op 29 december 2026, bij de echte Google:
+
+- Volledige verslagen van video's van 19 seconden, 55 seconden, 3:33 en 18:40, klaar in 11 tot 41 seconden. Een lezing van een uur, met
+  alleen het vlugge model: 18 seconden.
+- Nagekeken naast een eigen uitschrijving van dezelfde video's: de tijden, de tekst in beeld en de uitspraken klopten, op een naam en
+  een paar gemompelde woorden na.
+- Een gerichte vraag over tien seconden uit een video, en een video die niet bestaat.
+- Het hele verloop in Claude, van gedeelde link tot antwoord en notitie: 22 en 39 seconden.
+
+Met een nagebootste Google: elke foutmelding die Google beschrijft, een model dat blijft hangen, een verbinding die halverwege wegvalt
+en een dagtegoed dat op is.

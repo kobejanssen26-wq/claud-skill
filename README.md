@@ -28,9 +28,9 @@ Daarna kun je gewoon verder praten, ook dagen later in een ander gesprek:
 
 | | |
 |---|---|
-| Werkt goed | TikTok, Instagram (reels, berichten, fotoreeksen), Facebook, X |
+| Werkt goed | TikTok, Instagram (reels, berichten, fotoreeksen), Facebook, X, en **YouTube** (ook Shorts) met de [YouTube-koppeling](youtube-koppeling/README.md) |
 | Werkt ook | Pinterest, LinkedIn, Twitch-clips, Dailymotion, Imgur, 9gag, Streamable, Loom, VK, Bilibili, TED, SoundCloud, en veel andere sites |
-| Lukt soms | **YouTube**: dat houdt vaak verzoeken vanuit datacenters tegen. Met de [YouTube-koppeling](youtube-koppeling/README.md) bekijkt Google de video dan voor Claude. Zonder koppeling krijg je alleen titel, maker en stilstaande beelden |
+| Lukt soms | YouTube zonder koppeling: YouTube houdt vaak verzoeken vanuit datacenters tegen. Je krijgt dan alleen titel, maker en stilstaande beelden |
 | Werkt niet | alles waarvoor je ingelogd moet zijn: privéaccounts, verhalen (stories), en ook Reddit en Vimeo |
 
 Instagram zet vreemde bezoekers af en toe even op pauze. Een kwartiertje later lukt het dan weer.
