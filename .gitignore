@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+# De eigen YouTube-koppeling bevat een geheim adres en hoort niet in de repo.
+koppeling.json
